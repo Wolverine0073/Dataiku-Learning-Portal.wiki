@@ -1,10 +1,10 @@
 ### The following Graphics Reflect Dataiku's Architectural and Infrastructure 
 
-![A I  Solutions -  infra options](https://github.com/Wolverine0073/Dataiku-Learning-Portal/assets/117538044/0c8d51e8-0d7e-47bc-b56a-682e2722dff9)
-
 ![A I  Solutions -  Path to production](https://github.com/Wolverine0073/Dataiku-Learning-Portal/assets/117538044/aed6fb84-55fd-4d5c-84ff-eb35212b3e21)
 
 ![A I  Solutions - Automation Node](https://github.com/Wolverine0073/Dataiku-Learning-Portal/assets/117538044/8ffd15ed-5f1d-4885-801a-6ef7194fa537)
+
+![A I  Solutions -  infra options](https://github.com/Wolverine0073/Dataiku-Learning-Portal/assets/117538044/0c8d51e8-0d7e-47bc-b56a-682e2722dff9)
 
 ![A I  Solutions - Deployer_1](https://github.com/Wolverine0073/Dataiku-Learning-Portal/assets/117538044/6dad905c-4103-4cd2-90a4-0e101c713048)
 
